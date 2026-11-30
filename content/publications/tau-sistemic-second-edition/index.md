@@ -12,16 +12,16 @@ open_access: false
 
 publication:
   name: "Independently published"
-  short_name: "ISBN 979-8-18776-367-2"
+  short_name: "ISBN 979-8187754526"
   publisher: "Independently published"
 
 links:
   - label: "Amazon"
     url: "https://www.amazon.com/dp/B0H9BJ34MG"
 
-abstract: "Scholarly monograph synthesizing the Systemic Tau / RECD research program (2022–2026), including post-June 2026 extensions: excess³ / Φ₃, clinical–philosophical continuations, three-layer ontology, ontological ascent, and nested ordinal depth. Second Edition, July 2026. ISBN 979-8-18776-367-2. Selected corpus anchors include excess³ (10.5281/zenodo.21385937), Φ₃–RECD (10.5281/zenodo.21400599), and the RECD framework (10.5281/zenodo.21287252). Print and Kindle are sold on Amazon; the full text is not a free download."
+abstract: "Scholarly monograph synthesizing the Systemic Tau / RECD research program (2022–2026), including post-June 2026 extensions: excess³ / Φ₃, clinical–philosophical continuations, three-layer ontology, ontological ascent, and nested ordinal depth. Second Edition, July 2026. ISBN 979-8187754526. Selected corpus anchors include excess³ (10.5281/zenodo.21385937), Φ₃–RECD (10.5281/zenodo.21400599), and the RECD framework (10.5281/zenodo.21287252). Print and Kindle are sold on Amazon; the full text is not a free download."
 
-summary: "Second Edition monograph: Systemic Tau and the Discrete Architecture of Time (ISBN 979-8-18776-367-2). Print and Kindle on Amazon."
+summary: "Second Edition monograph: Systemic Tau and the Discrete Architecture of Time (ISBN 979-8187754526). Print and Kindle on Amazon."
 
 tags:
 - Systemic Tau
@@ -39,7 +39,7 @@ featured: true
 - Program synthesis for **Systemic Tau / RECD** (2022–2026).
 - Second Edition extensions: **excess³ / Φ₃**, three-layer ontology, ontological ascent, nested ordinal depth.
 - Bridges methods preprints, software, and philosophical continuations.
-- ISBN **979-8-18776-367-2**.
+- ISBN **979-8187754526**.
 - Print edition: *Systemic Tau and the Discrete Architecture of Time: A synthesis of the Systemic Tau paradigm, the Discrete Extramental Clock, the three-layer ontology, and ontological ascent* — Independently published, July 17, 2026 · 233 pp. · English · ISBN **979-8187754526** · [Amazon](https://www.amazon.com/dp/B0H9BJ34MG) (Kindle, hardcover, paperback).
 - En venta. No hay PDF gratuito en este sitio.
 
@@ -55,5 +55,5 @@ featured: true
 ## Citation
 
 ```
-Padilla-Villanueva, J. (2026). Systemic Tau and the Discrete Architecture of Time (2nd ed.). Independently published. ISBN 979-8-18776-367-2.
+Padilla-Villanueva, J. (2026). Systemic Tau and the Discrete Architecture of Time (2nd ed.). Independently published. ISBN 979-8187754526.
 ```

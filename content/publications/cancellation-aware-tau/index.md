@@ -50,6 +50,7 @@ featured: true
 | DOI / PDF | [10.5281/zenodo.23073069](https://doi.org/10.5281/zenodo.23073069) |
 | Código de la nota | [cancellation-aware-tau](https://github.com/johelpadilla/cancellation-aware-tau) |
 | Preprint que acompaña | [Reparación estructural](../tri-structural-self-repair/) |
+| Integración de κ en la alarma | [Índice de cancelación en la alarma](../kappa-alarm-integration/) |
 
 ## Cita
 

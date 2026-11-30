@@ -47,6 +47,7 @@ featured: true
 | Recurso | URL |
 |----------|-----|
 | DOI / PDF (v1.0.0) | [10.5281/zenodo.23645663](https://doi.org/10.5281/zenodo.23645663) |
+| Continuación (29 nov 2026) | [PIO-AI de propósito general](../general-purpose-pio-ai/) |
 
 ## Cita
 
