@@ -49,6 +49,7 @@ featured: true
 | DOI / PDF (v1.0.0) | [10.5281/zenodo.24670307](https://doi.org/10.5281/zenodo.24670307) |
 | Texto definitorio que continúa | [Physics-Informed Ordinal AI](../pio-ai/) |
 | Arquitectura neuromórfica citada | [Four-plane neuromorphic OS](../four-plane-neuromorphic-os/) |
+| Continuaciones (30 nov 2026) | [PIO-AI in the wild](../pio-ai-in-the-wild/) · [Dual-clock PIO-ODE](../dual-clock-pio-ode/) · [When does order beat physics?](../oct-order-vs-physics/) |
 
 ## Cita
 
