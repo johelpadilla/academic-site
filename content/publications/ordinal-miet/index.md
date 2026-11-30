@@ -34,7 +34,7 @@ tags:
 - Systemic Tau
 - Cancellation
 
-featured: true
+featured: false
 ---
 
 ## Qué afirma

@@ -32,7 +32,7 @@ tags:
 - Kendall
 - Systemic Tau
 
-featured: true
+featured: false
 ---
 
 ## Qué afirma

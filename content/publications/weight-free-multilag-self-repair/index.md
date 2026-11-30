@@ -31,7 +31,7 @@ tags:
 - Systemic Tau
 - Ordinal methods
 
-featured: true
+featured: false
 ---
 
 ## Qué afirma
