@@ -1,11 +1,12 @@
 ---
-title: 'excess³ / Φ₃'
-date: 2026-07-15
-summary: 'Proxy preespecificado de dependencia de orden 3 (superávit sinérgico).'
+title: 'excess³ / Φ₃ & Espectrometría POPCNT³'
+date: 2026-12-19
+summary: 'Dependencia sinérgica de orden 3, deslinde metodológico (Tomus IV v1.1) y cumulante entero Parseval–Walsh Zero-RNG.'
 tags:
   - excess3
+  - POPCNT
+  - Parseval-Walsh
   - RECD
-  - Higher-Order Dependence
 authors:
   - me
 featured: true
@@ -16,8 +17,10 @@ links:
     url: 'https://github.com/johelpadilla/excess3'
 ---
 
-**excess³** es un proxy continuo preespecificado del superávit sinérgico de orden 3, con protocolo nulo, checklist de reporte y validación sintética. En el reloj RECD, Φ₃ pasa de métrica paralela a contribución estructural (ganancia Γ₃ con puerta A₃).
+**excess³** es el *proxy* continuo preespecificado de dependencia sinérgica de orden 3 (`Tomus IV v1.1`), distinguido rigurosamente del residual de máxima entropía $\mathrm{Res}_{\mathrm{pair}} = \mathrm{KL}(P \,\|\, P^{(2)})$ y complementado en silicio/Python por el cumulante conexo entero de Walsh–Ursell $K_{12Y}^{\mathrm{int}}$ (`POPCNT³`) con varianza analítica de permutación *Zero-RNG*.
 
-- Métodos: [DOI 10.5281/zenodo.21385937](https://doi.org/10.5281/zenodo.21385937)
-- Código: [github.com/johelpadilla/excess3](https://github.com/johelpadilla/excess3)
-- Integración RECD: [10.5281/zenodo.21400599](https://doi.org/10.5281/zenodo.21400599)
+### Entregables
+- Suite metodológica `excess³`: [10.5281/zenodo.21385937](https://doi.org/10.5281/zenodo.21385937)
+- Espectrometría entera Parseval–Walsh *Zero-RNG*: [10.5281/zenodo.25434773](https://doi.org/10.5281/zenodo.25434773)
+- Integración dinámica $\Phi_3 \to \mathrm{RECD}$: [10.5281/zenodo.21400599](https://doi.org/10.5281/zenodo.21400599)
+- *Summa Tau Sistemica* — Tomus IV `v1.1` ([PDF](../../uploads/publications/summa-tomus-iv.pdf))

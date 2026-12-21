@@ -1,87 +1,29 @@
-# Academic Website - Dr. Johel Padilla-Villanueva, DrPH
+# Academic Website — Dr. Johel Padilla-Villanueva, DrPH
 
-📊 Personal academic website showcasing research in complex systems theory and public health.
+Personal academic website showcasing research in ordinal algebra, relational event time (`RECD`), Physics-Informed Ordinal AI (`PIO-AI`), machine-checked formal verification in `Lean 4.14.0` (`0 sorry`), open CMOS silicon (`TauCore` / `TauPQC-Guard`), and environmental public health.
 
-**Live site**: [https://johelpadilla.github.io/academic-site/](https://johelpadilla.github.io/academic-site/) *(Deploy URL)*
+**Live site**: [https://johelpadilla.github.io/academic-site/](https://johelpadilla.github.io/academic-site/)
 
-## 🔬 Research Focus
+## Research Lines & Milestones (December 2026)
 
-- **Systemic Tau (τ_s)** - Novel ordinal-based framework for complex system analysis
-- **Discrete Extramental Clock (RECD)** - Ontological approach to time in complex systems
-- **Early-warning signals** - Applications to public health (dengue, epidemiology)
-- **Fractal dynamics** - Complex system behavior and structural reorganization
+- **Systemic Tau ($\tau_s$) & Ordinal Information Limits** — Multivariate ordinal concordance, edge cancellation $\kappa$, and exact Wijsman rank-orbit bounds (`10.5281/zenodo.24764534`, `24769660`).
+- **Discrete Extramental Clock (`RECD`) & Renormalization** — Intrinsic three-tick majority fixed point $\lambda_{\mathrm{RECD}} = 3/2$, scaling exponent $\nu_{\mathrm{RECD}} = \ln 3 / \ln(3/2) \approx 2.709511$ (`25176199`, `25340727`, `25435274`), simplicial Hodge clock-shear cohomology (`25220984`), and Newtonian three-body relational dynamics (`25403781`).
+- **PIO-AI, TauCore Silicon & TauPQC-Guard** — Dual-clock and triadic allostatic ordinal Neural ODEs (`C1`–`C13`), scar-free neuromorphic self-repair (`24659394`), `5,989`-cell CMOS `POPCNT³` hardware (`8.95 pJ/scan`, `24911042`), Parseval–Walsh *Zero-RNG* spectrometry (`25434773`), and post-quantum physical assurance (`24962639`).
+- **Open Treatises & *Summa Tau Sistemica*** — *Summa Tau Sistemica* Tomes I–IV (`v1.1` `XeLaTeX 0/0/0`, Tome V in progress), *The Theory of Systemic Tau* (`10.5281/zenodo.25500615`, 153 pp., mapped 1:1 to 27 Lean 4.14.0 modules / 229 primary theorems, `0 sorry`), and *An Introduction to Systemic Tau* (`10.5281/zenodo.25500897`, 114 pp., PDF + EPUB 3.0).
 
-## 🛠️ Built With
+## Open Software Ecosystem (11 PyPI Packages & Web Apps)
 
-- **[HugoBlox](https://hugoblox.com/)** - Academic website framework
-- **[Hugo](https://gohugo.io/)** - Static site generator
+- **TauObservatory (64-bit WebAssembly)**: [johelpadilla.github.io/tauobservatory](https://johelpadilla.github.io/tauobservatory/) · [DOI 10.5281/zenodo.25028499](https://doi.org/10.5281/zenodo.25028499)
+- **PyPI Profile (11 packages)**: [pypi.org/user/johelpadilla](https://pypi.org/user/johelpadilla/) · [Official Manual DOI 10.5281/zenodo.25104731](https://doi.org/10.5281/zenodo.25104731)
+- **Interactive Studios**: [PIO-AI](https://johelpadilla.github.io/pio-ai/) · [TauCore Silicon](https://johelpadilla.github.io/taucore-silicon/) · [TauPQC-Guard](https://johelpadilla.github.io/taupqc-guard/) · [Academy Learning Tau](https://academylearningtau.streamlit.app)
 
-## 📚 Content Structure
-
-```
-content/
-├── publications/    # 23+ works (2026), including Summa Tau Sistemica I–IV
-├── projects/        # Active research projects
-├── teaching/        # Academic courses and materials
-└── slides/          # Presentation slides
-```
-
-## 🚀 Quick Start - Local Development
+## Local Build
 
 ```bash
-# Clone and enter directory
-git clone https://github.com/johelpadilla/academic-site
-cd academic-site
-
-# Run local server (includes draft content)
-hugo server -D
-
-# Navigate to http://localhost:1313
+hugo --minify
 ```
-
-## 📦 Software & Tools
-
-### Academy Learning Tau (educational Streamlit platform)
-- 🌐 **Live**: [academy-learning-tau.streamlit.app](https://academy-learning-tau.streamlit.app)
-- 📦 **Repo**: [github.com/johelpadilla/academy-learning-tau](https://github.com/johelpadilla/academy-learning-tau)
-- 🔖 **DOI**: [10.5281/zenodo.21301571](https://doi.org/10.5281/zenodo.21301571) · v1.1.0
-
-### Systemic Tau (Python package + macOS desktop)
-- 📦 **PyPI**: [`systemictau`](https://pypi.org/project/systemictau/)
-- 📥 **Desktop Releases**: [GitHub Releases](https://github.com/johelpadilla/systemictau/releases)
-- 📋 **User Guide**: [USER_GUIDE.md](https://github.com/johelpadilla/systemictau/blob/main/USER_GUIDE.md)
-
-### excess³
-- 📦 **Repo**: [github.com/johelpadilla/excess3](https://github.com/johelpadilla/excess3)
-- 🔖 **DOI**: [10.5281/zenodo.21385937](https://doi.org/10.5281/zenodo.21385937)
-
-## 📄 Curriculum Vitae
-
-- **CV (PDF)**: `static/uploads/CV.pdf`
-- **BibTeX database**: `static/uploads/publications.bib`
-
-## 🔗 Related Repositories
-
-| Repository | Purpose | Status |
-|---|---|---|
-| [`systemictau`](https://github.com/johelpadilla/systemictau) | Python implementation | ✅ Active |
-| [`tau-sistemic`](https://github.com/johelpadilla/tau-sistemic) | Core theory (Spanish) | 🔄 Development |
-| [`tau-sistemic-dengue-ews`](https://github.com/johelpadilla/tau-sistemic-dengue-ews) | Dengue application | ✅ Published |
-| [`ae_project`](https://github.com/johelpadilla/ae_project) | PhD thesis | 🔐 Private |
-
-## 📞 Contact & Collaboration
-
-- 📧 **Email**: See website contact page
-- 🏫 **Affiliation**: Universidad de Puerto Rico, DrPH Program
-- 🤝 **Collaboration**: Open to research partnerships in complex systems and public health
-
-## 📜 License & Usage
-
-Website content and materials are published under:
-- **Code**: MIT License
-- **Publications**: [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ---
 
-**Last Updated**: 2026-08-14 (Summa I–IV + presentación v1.4)  
-**Framework**: HugoBlox v5.x | Hugo v0.x
+**Last Updated**: 2026-12-21  
+**Framework**: HugoBlox / Hugo Extended
