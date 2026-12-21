@@ -19,9 +19,9 @@ hugoblox:
     # Schema.org type for structured data
     type: person # person | organization | local_business
     # Short tagline displayed on your site
-    tagline: "Systemic Tau and RECD"
+    tagline: "Systemic Tau · RECD · PIO-AI"
     # Site meta description for search engines and social sharing
-    description: "Academic site of Dr. Johel Padilla-Villanueva, DrPH — Systemic Tau, RECD, Summa Tau Sistemica, open software, and monographs."
+    description: "Academic site of Dr. Johel Padilla-Villanueva, DrPH — Systemic Tau, RECD, PIO-AI, Lean 4 formal verification, Summa Tau Sistemica, open software (11 PyPI packages & WebAssembly), and monographs."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "mrjohelpadilla" # Twitter/X handle for Twitter Cards (without @)
@@ -107,7 +107,7 @@ hugoblox:
     language_switcher: true
     # Custom footer text (HTML supported)
     # Root-absolute paths (baseURL is /academic-site/) so footer never 404s from nested pages
-    text: '<a href="/academic-site/about/">Sobre mí</a> · <a href="/academic-site/authors/me/">Autor</a> · <a href="/academic-site/publications/">Publicaciones</a> · <a href="https://orcid.org/0000-0002-5797-6931">ORCID</a> · <a href="https://github.com/johelpadilla">GitHub</a> · <a href="mailto:joel.padilla2@upr.edu">Contacto</a>'
+    text: '<a href="/academic-site/about/">Sobre mí</a> · <a href="/academic-site/authors/me/">Autor</a> · <a href="/academic-site/publications/">Publicaciones</a> · <a href="/academic-site/software/">Software</a> · <a href="https://orcid.org/0000-0002-5797-6931">ORCID</a> · <a href="https://github.com/johelpadilla">GitHub</a> · <a href="https://pypi.org/user/johelpadilla/">PyPI</a> · <a href="mailto:joel.padilla2@upr.edu">Contacto</a>'
 
   # ────────────────────────────────────────────────────────────────────────────
   # COPYRIGHT
@@ -177,10 +177,12 @@ hugoblox:
     suggestions:
       - Systemic Tau
       - RECD
+      - PIO-AI
+      - TauObservatory
+      - TauCore
+      - Lean 4
       - excess³
       - dengue
-      - Leonardo Polo
-      - Academy Learning Tau
     # Quick action shortcuts in search modal
     quick_actions: []
 

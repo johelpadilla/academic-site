@@ -1,6 +1,6 @@
 ---
 title: 'Sobre mí · About'
-date: 2026-07-17
+date: 2026-12-21
 type: landing
 summary: 'Perfil académico, líneas de investigación y contacto.'
 aliases:
@@ -45,14 +45,14 @@ sections:
     content:
       title: 'Programa de investigación'
       text: |-
-        El trabajo se organiza en torno a **Systemic Tau (τ_s)** y el **Reloj Extramental Discreto (RECD)**: métricas ordinales multivariadas, tiempo extramental discreto y dependencia de orden superior (**excess³ / Φ₃**), con aplicaciones a alerta temprana (dengue) y software abierto.
+        El trabajo se articula en torno a **Systemic Tau ($\tau_s$)**, el **Reloj Extramental Discreto (RECD)** y la **IA Ordinal Informada por la Física (`PIO-AI`)**: álgebra ordinal con cancelación por arista ($\kappa$), renormalización intrínseca por mayoría ($\lambda_{\mathrm{RECD}} = 3/2$, $\nu_{\mathrm{RECD}} = \ln 3 / \ln(3/2)$), cohomología simplicial de Hodge de relojes locales ($\lambda_{\mathrm{ST}} = 9/4$), límites exactos de información de Wijsman y dependencia sinérgica de orden superior (**excess³ / `POPCNT³`**), verificados en **27 módulos de Lean 4.14.0** (`229` teoremas primarios / `397` declaraciones `theorem`, `0 sorry`) y desplegados en **11 paquetes abiertos en PyPI**.
 
-        La arquitectura canónica está en la *Summa Tau Sistemica* (Tomos **I–IV** cerrados; **V** epidemiología en curso). En filosofía de la física, continúo el proyecto poliano con *El acto de ser relacional-discreto*. La síntesis de programa está en *Systemic Tau and the Discrete Architecture of Time* (2.ª ed., ISBN 979-8187754526).
+        La arquitectura filosófica y metodológica canónica reside en la *[Summa Tau Sistemica](/academic-site/publications/summa-tau-sistemica/)* (Tomos **I–IV** cerrados en edición `v1.1`; **Tomus V** sobre epidemiología y dengue en fase β). La síntesis matemática formal y docente se presenta en el díptico abierto *[The Theory of Systemic Tau](/academic-site/publications/theory-of-systemic-tau/)* (`10.5281/zenodo.25500615`) y *[An Introduction to Systemic Tau](/academic-site/publications/introduction-to-systemic-tau/)* (`10.5281/zenodo.25500897`), junto al libro de historia y divulgación *[The Order Beneath the Clock](/academic-site/publications/the-order-beneath-the-clock/)* (495 págs.) y la monografía filosófica poliana *El acto de ser relacional-discreto*.
 
         ### Enlaces rápidos
-        - [Perfil de autor](/academic-site/authors/me/) · [Publicaciones](/academic-site/publications/) · [Proyectos](/academic-site/project/)
-        - [ORCID](https://orcid.org/0000-0002-5797-6931) · [Google Scholar](https://scholar.google.com/citations?user=y5sLFVkAAAAJ&hl=en) · [GitHub](https://github.com/johelpadilla)
-        - [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Padilla-Villanueva%2C+Johel%22) · [BibTeX](/academic-site/uploads/BibTeX_Clean_2026.bib) · [CV PDF](/academic-site/uploads/resume.pdf)
+        - [Perfil de autor](/academic-site/authors/me/) · [Publicaciones](/academic-site/publications/) · [Proyectos](/academic-site/project/) · [Software](/academic-site/software/)
+        - [ORCID](https://orcid.org/0000-0002-5797-6931) · [Google Scholar](https://scholar.google.com/citations?user=y5sLFVkAAAAJ&hl=en) · [GitHub](https://github.com/johelpadilla) · [PyPI](https://pypi.org/user/johelpadilla/)
+        - [Comunidad Zenodo (`tau-sistemic`)](https://zenodo.org/communities/tau-sistemic/) · [BibTeX 2026](/academic-site/uploads/BibTeX_Clean_2026.bib) · [CV PDF](/academic-site/uploads/resume.pdf)
         - Contacto: [joel.padilla2@upr.edu](mailto:joel.padilla2@upr.edu)
     design:
       columns: '1'

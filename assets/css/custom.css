@@ -496,6 +496,10 @@ section p.text-xs {
   background: color-mix(in oklab, white 70%, transparent);
 }
 
+.tau-product-grid + .tau-product-grid {
+  margin-top: 0.85rem;
+}
+
 .dark .tau-product-grid {
   background: color-mix(in oklab, #0b1220 75%, transparent);
 }
